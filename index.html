@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>勝利の女神ニケ 指揮官呼ばれ方クイズ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div id="start-box">
+      <h1>勝利の女神ニケ 指揮官呼ばれ方クイズ</h1>
+      <p>勝利の女神ニケで、指揮官がどのように呼ばれるかを当てるクイズです。</p>
+<!--      <p>（複数ある場合、最も頻度の高いと思った呼び方を作成者が選んでいます）</p>
+-->      <p>全8問。</p>
+      <button id="start-btn">クイズ開始</button>
+    </div>
+
+    <div id="quiz-box" class="hidden">
+      <p id="question-number"></p>
+      <p id="question"></p>
+      <p id="nikke-name"></p>
+
+	<div id="question-content">
+        <div id="question-image-area"></div>
+        <div id="choices"></div>
+      </div>
+
+      <p id="answer-result"></p>
+
+      <button id="next-btn" class="hidden">次へ</button>
+      <button id="back-btn">最初に戻る</button>
+    </div>
+
+    <div id="result-box" class="hidden">
+      <h2>結果</h2>
+      <p id="score"></p>
+      <button id="restart-btn">もう一度遊ぶ</button>
+      <button id="share-btn">Xで共有</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
